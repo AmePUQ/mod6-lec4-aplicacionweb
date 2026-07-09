@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Acerca de {{nombreTienda}}</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    {{> navbar}}
+
+    <main>
+        <h1>Acerca de {{nombreTienda}}</h1>
+
+        <p>
+            MiniShop es una tienda ficticia creada como ejercicio práctico
+            para aprender Node.js, Express y Handlebars.
+        </p>
+
+        <p>
+            En esta aplicación se muestran productos dinámicos, páginas reutilizables
+            y un formulario de contacto procesado desde el servidor.
+        </p>
+
+        <img class="imagen-about" src="img/tienda.jpg" alt="Imagen de tienda">
+    </main>
+
+    {{> footer}}
+
+</body>
+</html>

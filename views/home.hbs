@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>{{nombreTienda}}</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    {{> navbar}}
+
+    <main>
+        <h1>{{mayusculas nombreTienda}}</h1>
+        <p>{{mensajeBienvenida}}</p>
+
+        <h2>Productos disponibles</h2>
+
+        <section class="productos">
+            {{#each productos}}
+                <article class="producto">
+                    <img src="{{imagen}}" alt="{{nombre}}">
+                    <h3>{{nombre}}</h3>
+                    <p>Precio: ${{precio}}</p>
+
+                    {{#if disponible}}
+                        <p class="stock">En stock</p>
+                    {{else}}
+                        <p class="agotado">Agotado</p>
+                    {{/if}}
+                </article>
+            {{/each}}
+        </section>
+    </main>
+
+    {{> footer}}
+
+</body>
+</html>
